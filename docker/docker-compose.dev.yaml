@@ -532,7 +532,7 @@ services:
       timeout: 3s
       retries: 60
     ports:
-      - "5432:5432"
+      - "15432:5432"
 
   # The mysql database.
   db_mysql:
@@ -583,7 +583,7 @@ services:
           "redis-cli ping | grep -q PONG",
         ]
     ports:
-      - "6379:6379"
+      - "16379:6379"
 
   # The DifySandbox
   sandbox:
@@ -990,7 +990,7 @@ services:
         soft: ${QDRANT_NOFILE_SOFT:-524288}
         hard: ${QDRANT_NOFILE_HARD:-524288}
     ports:
-      - "6333:6333"
+      - "16333:6333"
 
   # The Couchbase vector store.
   couchbase-server:
